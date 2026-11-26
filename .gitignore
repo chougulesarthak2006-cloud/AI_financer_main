@@ -1,28 +1,24 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
-
-# Backend
-backend/.env
-backend/.env.*
+# Python virtual environments
+venv/
+.venv/
 backend/venv/
 backend/.venv/
-backend/data/
-backend/*.db
-backend/.pytest_cache/
+
+# Python cache
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+**/__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# ML model
+# Keep this if your application requires the model
+# data/category_model.pkl
